@@ -84,3 +84,12 @@ You can tail the logs to check whether it's started properly.
   ```
 
   TODO: Add image.
+
+## Possible Errors:
+
+- I uploaded a bunch of files and my system crashed, now I can't upload it again. how to fix it ?
+ 1. Delete the files that where uploaded;
+ 2. Stop Alfresco;
+ 3. Clear temp files (see step usage step 4);
+ 4. Start Alfresco;
+ 5. Try again.
